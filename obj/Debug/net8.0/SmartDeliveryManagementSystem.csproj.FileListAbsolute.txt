@@ -1,0 +1,16 @@
+D:\SmartDeliveryManagementSystem\Assignment03\obj\Debug\net8.0\SmartDeliveryManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\SmartDeliveryManagementSystem\Assignment03\obj\Debug\net8.0\SmartDeliveryManagementSystem.AssemblyInfoInputs.cache
+D:\SmartDeliveryManagementSystem\Assignment03\obj\Debug\net8.0\SmartDeliveryManagementSystem.AssemblyInfo.cs
+D:\SmartDeliveryManagementSystem\Assignment03\obj\Debug\net8.0\SmartDeliveryManagementSystem.csproj.CoreCompileInputs.cache
+D:\SmartDeliveryManagementSystem\Assignment03\bin\Debug\net8.0\SmartDeliveryManagementSystem.exe
+D:\SmartDeliveryManagementSystem\Assignment03\bin\Debug\net8.0\SmartDeliveryManagementSystem.deps.json
+D:\SmartDeliveryManagementSystem\Assignment03\bin\Debug\net8.0\SmartDeliveryManagementSystem.runtimeconfig.json
+D:\SmartDeliveryManagementSystem\Assignment03\bin\Debug\net8.0\SmartDeliveryManagementSystem.runtimeconfig.dev.json
+D:\SmartDeliveryManagementSystem\Assignment03\bin\Debug\net8.0\SmartDeliveryManagementSystem.dll
+D:\SmartDeliveryManagementSystem\Assignment03\bin\Debug\net8.0\SmartDeliveryManagementSystem.pdb
+D:\SmartDeliveryManagementSystem\Assignment03\obj\Debug\net8.0\SmartDeliveryManagementSystem.dll
+D:\SmartDeliveryManagementSystem\Assignment03\obj\Debug\net8.0\refint\SmartDeliveryManagementSystem.dll
+D:\SmartDeliveryManagementSystem\Assignment03\obj\Debug\net8.0\SmartDeliveryManagementSystem.pdb
+D:\SmartDeliveryManagementSystem\Assignment03\obj\Debug\net8.0\SmartDeliveryManagementSystem.genruntimeconfig.cache
+D:\SmartDeliveryManagementSystem\Assignment03\obj\Debug\net8.0\ref\SmartDeliveryManagementSystem.dll
+D:\SmartDeliveryManagementSystem\Assignment03\obj\Debug\net8.0\SmartDel.E0ABD3B9.Up2Date
